@@ -1,0 +1,1 @@
+export { devopsAutomationPlugin, TestPage } from './plugin';
