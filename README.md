@@ -4,7 +4,9 @@ Welcome to the IBM DevOps Automation plugin. It's the frontend of IBM DevOps Aut
 
 This plugin was created for [IBM DevOps Automation](https://www.ibm.com/devops-automation)
 
+## Contributors
 
+- Fan Hu (@fewproud) — original developer of this RHDH / Backstage plugin during his time at IBM. The project was later migrated into this repository, so earlier development history is not fully preserved in GitHub.
 
 ## Getting started
 
